@@ -1,0 +1,16 @@
+C:\Users\lisal\source\repos\lab\lab\bin\Debug\net10.0\lab.exe
+C:\Users\lisal\source\repos\lab\lab\bin\Debug\net10.0\lab.deps.json
+C:\Users\lisal\source\repos\lab\lab\bin\Debug\net10.0\lab.runtimeconfig.json
+C:\Users\lisal\source\repos\lab\lab\bin\Debug\net10.0\lab.runtimeconfig.dev.json
+C:\Users\lisal\source\repos\lab\lab\bin\Debug\net10.0\lab.dll
+C:\Users\lisal\source\repos\lab\lab\bin\Debug\net10.0\lab.pdb
+C:\Users\lisal\source\repos\lab\lab\obj\Debug\net10.0\lab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lisal\source\repos\lab\lab\obj\Debug\net10.0\lab.AssemblyInfoInputs.cache
+C:\Users\lisal\source\repos\lab\lab\obj\Debug\net10.0\lab.AssemblyInfo.cs
+C:\Users\lisal\source\repos\lab\lab\obj\Debug\net10.0\lab.csproj.CoreCompileInputs.cache
+C:\Users\lisal\source\repos\lab\lab\obj\Debug\net10.0\lab.dll
+C:\Users\lisal\source\repos\lab\lab\obj\Debug\net10.0\refint\lab.dll
+C:\Users\lisal\source\repos\lab\lab\obj\Debug\net10.0\lab.pdb
+C:\Users\lisal\source\repos\lab\lab\obj\Debug\net10.0\lab.genruntimeconfig.cache
+C:\Users\lisal\source\repos\lab\lab\obj\Debug\net10.0\ref\lab.dll
+C:\Users\lisal\source\repos\lab\lab\obj\Debug\net10.0\lab.csproj.Up2Date
